@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: net.krungsri.bootcamp.service.TodoServiceTest
+-------------------------------------------------------------------------------
+Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.789 s -- in net.krungsri.bootcamp.service.TodoServiceTest

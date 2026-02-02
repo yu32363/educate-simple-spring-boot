@@ -1,0 +1,10 @@
+net/krungsri/bootcamp/model/dto/Todo.class
+net/krungsri/bootcamp/repository/TodoRepository.class
+net/krungsri/bootcamp/BootcampApplication.class
+net/krungsri/bootcamp/model/client/TodoResponse.class
+net/krungsri/bootcamp/service/TodoService.class
+net/krungsri/bootcamp/model/dto/GetTodosResponse.class
+net/krungsri/bootcamp/controller/TodoController.class
+net/krungsri/bootcamp/model/entity/TodoEntity.class
+net/krungsri/bootcamp/model/client/TodoRequest.class
+net/krungsri/bootcamp/service/client/JsonPlaceholderClient.class
